@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethic-Tex | Одежда Будущего</title>
+    <style>
+        :root {
+            --primary: #00ffcc;
+            --bg: #0f172a;
+            --card-bg: #1e293b;
+            --text: #f8fafc;
+            --accent: #f43f5e;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.8)),
+                        url('https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?auto=format&fit=crop&q=80&w=1000'); /* Фоновое фото ткани */
+            background-size: cover;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 { font-size: 4rem; margin-bottom: 10px; color: var(--primary); }
+        .subtitle { font-size: 1.5rem; opacity: 0.9; }
+
+        .container { max-width: 1000px; margin: 0 auto; padding: 50px 20px; }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 15px;
+            border-bottom: 4px solid var(--primary);
+            transition: transform 0.3s;
+        }
+
+        .card:hover { transform: translateY(-10px); }
+
+        .card h3 { color: var(--primary); margin-top: 0; }
+
+        .police-section {
+            background: #111827;
+            border: 2px dashed var(--accent);
+            padding: 40px;
+            border-radius: 20px;
+            margin-top: 50px;
+        }
+
+        .police-section h2 { color: var(--accent); }
+
+        .badge {
+            background: var(--accent);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 30px;
+            background: var(--card-bg);
+        }
+
+        th, td { padding: 15px; border: 1px solid #334155; text-align: left; }
+        th { background: #334155; color: var(--primary); }
+
+        .btn {
+            display: inline-block;
+            background: var(--primary);
+            color: var(--bg);
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            margin-top: 30px;
+            transition: 0.3s;
+        }
+
+        .btn:hover { opacity: 0.8; box-shadow: 0 0 20px var(--primary); }
+
+        footer { text-align: center; padding: 40px; opacity: 0.6; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>ETHIC-TEX</h1>
+    <p class="subtitle">Интеллект в каждом волокне. Честность в каждой нити.</p>
+    <a href="#order" class="btn">УЗНАТЬ БОЛЬШЕ</a>
+</header>
+
+<div class="container">
+    <section>
+        <center><h2>Инновации комфорта</h2></center>
+        <div class="features">
+            <div class="card">
+                <h3>Биометрия</h3>
+                <p>Вшитые серебряные нити считывают ЭКГ и давление. Ваша одежда знает о вашем здоровье больше, чем врач.</p>
+            </div>
+            <div class="card">
+                <h3>Арома-терапия</h3>
+                <p>Микрокапсулы выделяют запах свежего леса или мяты при повышении температуры тела. Забудьте о запахе пота.</p>
+            </div>
+            <div class="card">
+                <h3>Nano-Wash</h3>
+                <p>Электроника защищена гидрофобным слоем. Выдерживает до 100 циклов стирки в обычном режиме.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="police-section">
+        <span class="badge">Эксклюзивно для МВД</span>
+        <h2>Модуль «Чистые Руки» (Anti-Bribe)</h2>
+        <p>Специальное программное обеспечение, интегрированное в ткань. Система блокирует возможность коррупционных действий на физическом уровне.</p>
+        <ul>
+            <li><strong>Мониторинг стресса:</strong> ИИ вычисляет аномальное поведение.</li>
+            <li><strong>Электро-импульс:</strong> Разряд тока при попытке принять взятку.</li>
+            <li><strong>Cloud-отчет:</strong> Данные передаются в штаб мгновенно.</li>
+        </ul>
+    </section>
+
+    <section id="order">
+        <center><h2>Технические данные</h2></center>
+        <table>
+            <tr>
+                <th>Характеристика</th>
+                <th>Значение</th>
+            </tr>
+            <tr>
+                <td>Материал</td>
+                <td>Графеновый хлопок (G-Cotton)</td>
+            </tr>
+            <tr>
+                <td>Сила тока (Justice Mode)</td>
+                <td>15 мА (безопасно, но эффективно)</td>
+            </tr>
+            <tr>
+                <td>Автономность</td>
+                <td>7 дней без подзарядки</td>
+            </tr>
+        </table>
+    </section>
+</div>
+
+<footer>
+    &copy; 2026 Ethic-Tex Global Industries. Проект для курса Всемирной Истории.
+</footer>
+
+</body>
+</html>
